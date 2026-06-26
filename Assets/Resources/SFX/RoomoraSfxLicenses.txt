@@ -1,0 +1,15 @@
+Roomora SFX sources:
+
+- RoomoraPencilWrite.ogg
+  Source: Pencil Sounds by AntumDeluge
+  URL: https://opengameart.org/content/pencil-sounds
+  License: Creative Commons Zero (CC0)
+
+- RoomoraFootsteps.ogg
+- Footsteps/RoomoraFootstepWood01.ogg
+- Footsteps/RoomoraFootstepWood02.ogg
+- Footsteps/RoomoraFootstepWood03.ogg
+- Footsteps/RoomoraFootstepWood04.ogg
+  Source: 100 CC0 SFX #2 by rubberduck
+  URL: https://opengameart.org/content/100-cc0-sfx-2
+  License: Creative Commons Zero (CC0)
